@@ -1,0 +1,54 @@
+/* Nền hồng nhạt dịu */
+.register-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffe6eb 0%, #ffd6f0 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Thẻ đăng ký */
+.register-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 35px 40px;
+    width: 100%;
+    max-width: 480px;
+    box-shadow: 0 8px 24px rgba(255, 105, 180, 0.3);
+}
+
+/* Input hồng */
+.form-control-pink {
+    border: 1.5px solid #ffb6c1;
+    border-radius: 10px;
+    transition: all 0.2s;
+}
+
+.form-control-pink:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 0 0.2rem rgba(255, 182, 193, 0.4);
+}
+
+/* Nút hồng */
+.btn-pink {
+    background-color: #ff69b4;
+    border: none;
+    color: white;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px 0;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-pink:hover {
+    background-color: #ff1493;
+    transform: translateY(-2px);
+}
+
+/* Tiêu đề gradient */
+.text-gradient {
+    background: linear-gradient(90deg, #ff69b4, #ff85c1, #ffb6c1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
